@@ -13,8 +13,6 @@
 [![Instagram](https://img.shields.io/badge/Instagram-black?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/fachryyz)
 [![Email](https://img.shields.io/badge/Email-black?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fachriakbarkutubi@gmail.com)
 
-<br clear="right"/>
-
 ---
 
 ### Selected Work
