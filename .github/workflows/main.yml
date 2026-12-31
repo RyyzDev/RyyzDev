@@ -17,7 +17,9 @@ jobs:
       - uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
+          experimental_features: --allow-extras-js
           extras_js: |
             document.querySelectorAll('.field').forEach(el => {
               if (el.textContent.includes('Joined GitHub')) el.remove();
             });
+
