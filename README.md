@@ -1,6 +1,6 @@
 ### Hi, I'm Fachri Akbar Kutubi
 
-**Lead Software Engineer @ Godinov Indonesia · Informatics Engineering @ UIN Syarif Hidayatullah Jakarta**
+**Informatics Engineering @ UIN Syarif Hidayatullah Jakarta**
 
 Building offline-first systems, multi-tenant databases, payment integrations, and practical CI/CD pipelines.
 
